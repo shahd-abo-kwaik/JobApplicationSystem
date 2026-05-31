@@ -1,0 +1,25 @@
+Job Application Information
+===========================
+
+Full Name: Shahd Abo Kwaik
+Address: Gaza
+Phone Number: 0597738244
+Marital Status: Single
+Birthdate: 2004-04-04
+
+Selected Skills:
+- Java
+- HTML
+- CSS
+- JavaScript
+- Team Work
+
+Image File: C:\Users\Pc\OneDrive\الصور\shosho ai.jpg
+
+Cover Letter:
+Dear Hiring Manager,
+
+I am applying for this job opportunity.
+I have good skills in Java and JavaFX.
+
+Thank you.
